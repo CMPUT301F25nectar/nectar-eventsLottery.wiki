@@ -183,15 +183,5 @@
 | Reports database errors or conflicts to the appropriate activity | `UserActivity`, `AdminActivity` |
 | Handles data validation and formatting before saving to the database | `EventManager`, `OrganizerActivity` |
 
-### LogManager
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Records all key user, organizer, and admin actions within the system | `Admin`, `Organizer`, `EventManager` |
-| Stores logs of notifications sent to entrants for audit and review | `NotificationHandler`, `AdminActivity` |
-| Tracks lottery draws and waiting list updates for transparency | `WaitingListManager`, `EventManager` |
-| Provides access to activity logs for admin review and compliance | `AdminActivity` |
-| Archives old logs and removes expired entries from the database | `DataManager` |
-| Generates reports of user activity upon admin request | `Admin`, `DataManager` |
 
 
