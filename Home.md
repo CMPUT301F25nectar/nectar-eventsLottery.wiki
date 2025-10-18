@@ -5,4 +5,4 @@ Welcome to the nectar-eventsLottery wiki!
 [Meeting #2](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Meeting-%232) 
 
 ## CRC Cards 
-[crc cards]()
+[crc cards](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/CRC-Cards)
