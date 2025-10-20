@@ -4,11 +4,19 @@
 |----------------------|-------------------|
 | Keeps personal details such as name, email, and phone number | `DataManager` |
 | Allows users to enable or disable event notifications | `NotificationHandler`, `UserActivity` |
-| Stores and manages user preferences such as notification settings | `NotificationHandler` |
+| Maintains user preferences such as notification and accessibility settings| `NotificationHandler`, `DataManager` |
 | Updates profile details or deletes account when requested | `DataManager` |
 | Retrieves saved preferences when the user logs in or the app launches | `DataManager` |
 | Keeps record of joined events and waitlist status | `Event`, `WaitlistManager` |
 | Receives and stores notifications when selected or not selected in the lottery draw | `NotificationHandler` |
+| Provides device location when joining an event that requires geolocation | `UserActivity`, `EventManager` |
+| Creates, edits, publishes, or deletes events when the user has organizer privileges | `EventManager`, `OrganizerActivity` |
+| Uploads and manages event posters when the user has organizer privileges | `ImageHandler`, `OrganizerActivity` |
+| Manages entrant lists and performs lottery draws when the user has organizer privileges | `WaitlistManager`, `OrganizerActivity` |
+| Views, reviews, and removes events, users, or images when the user has admin privileges | `EventManager`, `DataManager`, `ImageHandler`, `AdminActivity` |
+| Reviews notifications and system logs when the user has admin privileges | `NotificationHandler`, `LogManager`, `AdminActivity` |
+| Oversees fairness of lotteries and waiting lists when the user has admin privileges | `WaitlistManager`, `EventManager`, `AdminActivity` |
+
 
 ### UserActivity
 
@@ -68,6 +76,8 @@
 | Initiates the lottery draw to randomly select entrants from the waiting list | `WaitlistManager` |
 | Displays the list of selected entrants and their confirmation status | `WaitlistManager`, `NotificationHandler` |
 | Publishes finalized events so entrants can view and join them | `EventManager`, `DataManager` |
+| Provides an option to enable or disable geolocation requirement during event creation | `EventManager`, `Event` |
+
 
 ### Admin
 
@@ -104,6 +114,7 @@
 | Provides event information to entrants who scan a QR code | `QRScanner` |
 | Updates event data when modified by organizer or admin | `EventManager`, `Admin` |
 | Displays event details to entrants for viewing or sign-up | `EventActivity` |
+| Stores flag indicating whether geolocation is required for event registration | `EventManager` |
 
 ### EventManager
 
@@ -118,7 +129,10 @@
 | Updates waiting list and participant lists when entrants join or leave | `WaitingListManager`, `Event` |
 | Validates event details (time conflicts, missing fields) before publishing | `OrganizerActivity` |
 | Handles admin-level removal of inappropriate or duplicate events | `Admin` |
-| Syncs event information with Firebase or other database in real time | `DataManager` |
+| Syncs event information with Firebase or other database in real time | `DataManager` | 
+| Exports final list of confirmed entrants in CSV format upon organizer request | `DataManager`, `OrganizerActivity` |
+| Handles organizer’s choice to enable or disable geolocation for an event | `OrganizerActivity`, `Event` |
+| Verifies user's device geolocation when joining events that require it | `UserActivity`, `DataManager` |
 
 ### WaitingListManager
 
