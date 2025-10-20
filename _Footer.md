@@ -52,18 +52,6 @@
 | Displays the user's event history, including joined, selected, and declined events | `Event`, `DataManager` |
 | Saves updated profile information to the database | `DataManager` |
 
-### Organizer
-
-| **Responsibilities** | **Collaborators** |
-|-----------------------|-------------------|
-| Keeps organizer information such as name, contact email, and organization details | `DataManager` |
-| Creates, edits, and deletes events within the system | `Event`, `DataManager` |
-| Defines event details including title, description, date, time, capacity, and registration window | `Event` |
-| Initiates and manages the lottery draw for selecting entrants from the waiting list | `WaitlistManager` |
-| Publishes created events and makes them available for entrants to view | `EventManager` |
-| Uploads and updates event poster images | `ImageHandler` |
-| Generates event QR codes for sharing and registration access | `QRScanner` |
-
 ### OrganizerActivity
 
 | **Responsibilities** | **Collaborators** |
@@ -78,18 +66,6 @@
 | Publishes finalized events so entrants can view and join them | `EventManager`, `DataManager` |
 | Provides an option to enable or disable geolocation requirement during event creation | `EventManager`, `Event` |
 
-
-### Admin
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Keeps admin account information such as name, email, and access privileges | `DataManager` |
-| Reviews, verifies, and approves organizer accounts and their events before publication | `EventManager`, `Organizer` |
-| Monitors all ongoing events and waiting lists for fairness and compliance | `WaitlistManager`, `Event` |
-| Removes inappropriate or duplicate events if necessary | `EventManager` |
-| Manages and updates global application policies and rules | `DataManager` |
-| Oversees system notifications or alerts for rule violations | `NotificationHandler` |
-| Has read-only access to entrant data for audit purposes | `Entrant`, `DataManager` |
 
 ### AdminActivity
 
