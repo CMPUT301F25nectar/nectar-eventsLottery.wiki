@@ -2,7 +2,7 @@
 
 | **Responsibilities** | **Collaborators** |
 |----------------------|-------------------|
-| Keeps personal details such as name, email, and phone number | `DataManager` |
+| Keeps personal details such as name, email, device id and phone number | `DataManager` |
 | Allows users to enable or disable event notifications | `NotificationHandler`, `UserActivity` |
 | Maintains user preferences such as notification and accessibility settings| `NotificationHandler`, `DataManager` |
 | Updates profile details or deletes account when requested | `DataManager` |
