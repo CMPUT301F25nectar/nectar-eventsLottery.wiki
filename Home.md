@@ -6,3 +6,6 @@ Welcome to the nectar-eventsLottery wiki!
 
 ## CRC Cards 
 [crc cards](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/CRC-Cards)
+
+## Product Backlog
+[product backlog](https://github.com/orgs/CMPUT301F25nectar/projects/1/views/1)
