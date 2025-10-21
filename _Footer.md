@@ -76,7 +76,7 @@
 | Enables the admin to select and remove specific events from the event list | `ImageHandler` |
 | Enables the admin to select and remove user or organizer profiles from the profile list | `UserActivity` |
 | Displays logs of all notifications sent by organizers to entrants | `NotificationHandler` |
-|  | `DataManager` |
+| Allow admin to delete organizers through viewing all events and deleting the organizer associated with the event | `DataManager` |
 
  ### Event
 
