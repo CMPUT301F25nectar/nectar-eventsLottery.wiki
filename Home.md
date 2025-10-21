@@ -9,3 +9,6 @@ Welcome to the nectar-eventsLottery wiki!
 
 ## CRC Cards 
 [crc cards](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/CRC-Cards)
+
+## StoryBoard 
+[story board](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Story-Board)
