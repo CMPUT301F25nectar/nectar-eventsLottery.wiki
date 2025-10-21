@@ -1,12 +1,12 @@
 # Overall Story Board
 
 ##  Organizer Story Board With Descriptions 
-<img width="800" height="288" alt="Map of Entrants" src="https://github.com/user-attachments/assets/54033ba3-48f2-4d41-9db6-0d5f039949fd" />
-<img width="800" height="328" alt="Edit Event" src="https://github.com/user-attachments/assets/ba768a64-b27a-4c58-b5fb-b7205087047a" />
+<img width="800" height="272" alt="Map of Entrants" src="https://github.com/user-attachments/assets/5b739cc1-692d-473b-a2bd-b6bc11403f99" />
+<img width="800" height="328" alt="Edit Event" src="https://github.com/user-attachments/assets/9615bf61-577e-41ec-8826-42bca68fb90d" />
 
 ## Entrant Story Board With Descriptions
 
 ## Admin Story Board With Descriptions
-<img width="800" height="520" alt="Admin_ User Notifications and Images" src="https://github.com/user-attachments/assets/40cc16d6-1363-4626-b060-5734e48e5fe7" />
-<img width="800" height="320" alt="Admin Deletes Profiles, Organizers, and Events" src="https://github.com/user-attachments/assets/62cd6451-de5d-430f-8e13-b1ce031cfc5f" />
+<img width="800" height="432" alt="Admin_ User Notifications and Images" src="https://github.com/user-attachments/assets/0e8d44bc-b9e2-4071-83be-dfab6efeba21" />
+<img width="800" height="320" alt="Admin Deletes Profiles, Organizers, and Events" src="https://github.com/user-attachments/assets/dbbd5461-dfcd-47c9-9262-fd5a71386523" />
 
