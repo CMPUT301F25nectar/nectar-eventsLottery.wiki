@@ -1,4 +1,5 @@
 # Overall Story Board
+<img width="" height="" alt="Overall Story Board" src="https://github.com/user-attachments/assets/88db5f36-1262-4a90-ab56-5be911e23e57" />
 
 ##  Organizer Story Board With Descriptions 
 <img width="" height="" alt="Map of Entrants" src="https://github.com/user-attachments/assets/5b739cc1-692d-473b-a2bd-b6bc11403f99" />
