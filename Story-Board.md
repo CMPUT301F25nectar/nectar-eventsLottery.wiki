@@ -1,5 +1,5 @@
 # Overall Story Board
-<alt="Overall Story Board" src="https://github.com/user-attachments/assets/a484fbb0-f403-48bb-b946-09cd737436ff" />
+<img width ="" height="" alt="Overall Story Board" src="https://github.com/user-attachments/assets/a484fbb0-f403-48bb-b946-09cd737436ff" />
 
 
 ##  Organizer Story Board With Descriptions 
