@@ -5,7 +5,7 @@ Welcome to the nectar-eventsLottery wiki!
 [Meeting #2](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Meeting-%232) 
 
 ## Product Backlog
-[Product Backlog](https://github.com/orgs/CMPUT301F25nectar/projects/1/views/1)
+[Product Backlog](https://github.com/orgs/CMPUT301F25nectar/projects/1)
 
 ## CRC Cards 
 [CRC Cards](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/CRC-Cards)
