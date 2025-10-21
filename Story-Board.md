@@ -7,6 +7,7 @@
 ## Entrant Story Board With Descriptions
 
 ## Admin Story Board With Descriptions
-<img width="" height="" alt="Admin_ User Notifications and Images" src="https://github.com/user-attachments/assets/0e8d44bc-b9e2-4071-83be-dfab6efeba21" />
+<img width="800" height="432" alt="Admin_ User Notifications and Images" src="https://github.com/user-attachments/assets/d6056760-5d74-4361-982a-97aab2629c54" />
+
 <img width="" height="" alt="Admin Deletes Profiles, Organizers, and Events" src="https://github.com/user-attachments/assets/dbbd5461-dfcd-47c9-9262-fd5a71386523" />
 
