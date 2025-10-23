@@ -1,9 +1,9 @@
 Attendance
 - [x] Nour
 - [x] Monika
-- [ ] Channel
-- [ ] Riya
-- [ ] Hana
+- [x] Channel
+- [x] Riya
+- [x] Hana
 
 Meeting minutes 
 * Create code base (done)
