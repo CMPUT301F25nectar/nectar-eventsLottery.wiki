@@ -1,4 +1,11 @@
-## Meeting minutes 
+Attendance
+- [x] Nour
+- [x] Monika
+- [ ] Channel
+- [ ] Riya
+- [ ] Hana
+
+Meeting minutes 
 * Create code base (done)
 * Branch protection rules 
   * High quality code (look up how to set that up)
