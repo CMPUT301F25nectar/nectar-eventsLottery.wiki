@@ -14,3 +14,6 @@ Welcome to the nectar-eventsLottery wiki!
 
 ## StoryBoards
 [Story Boards](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Story-Board)
+
+## Project Part 2
+[Story Boards](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Project-Part-2)
