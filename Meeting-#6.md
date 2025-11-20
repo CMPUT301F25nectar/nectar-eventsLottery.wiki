@@ -7,13 +7,19 @@
 ### Events 
 * the hash map implementation could be a struggle, just have the separate lists attached to the event 
 * separate lists attached at the event level not within UserListManager
-* 
+* instead of delay, use time comparison 
+* queue in the event? reg open and take the timestamp of that, organizer 
+* there needs to be a waitlist period and a registration period 
+* auto-replacement
+* scrap delay 
+
 
 ### MyEvents and Event Creation
 * android has its own time checker, no need to check it on your own 
 * add the asterisks to indicate mandatory fields
 * QR code needs to be set up like now
-* qrcode is stored as text, render as qr code (hash, theres a method for this)
+* QRcode is stored as text, but its actual development and showcasing is within the app itself and you render as QR code there (hash, theres a method for this)
+* for image, store the path find the path and showcase
 
 ### Profile Creation 
 * when you delete a profile, it deletes the profile in the database but its information is still present on the screen 
@@ -34,6 +40,7 @@
 ### Other Advice 
 * if you want to use tags, just give the event an array of tags and append to it with its creation (this means create events needs an add tag portion)
 * group things better within the directory
+* move more things from backlog, just being more active there in general 
 * make more UI tests, also in the wrong folder so just move it  
 * push to main way more, less conflicts, even if its comment code 
 * start UML now (not said in meeting but just to mention)
@@ -42,7 +49,7 @@
 * maybe take a pause on geolocation and admin, focus on other stuff as the stuff before needs to be complete or at least close to
 * break into teams to split work
 * get database stuff done today or at least really soon
-  * getting qr and image set up for the db
+* getting QR and image set up for the db
 * comment more,  
 
 ## For presentation 
