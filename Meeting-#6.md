@@ -5,7 +5,9 @@
 * Some crashes that just need fixing, lots of the ui is set up with some behaviours 
 
 ### Events 
-* the hashmap implementation could be a struggle, just have the separate lists attached to the event 
+* the hash map implementation could be a struggle, just have the separate lists attached to the event 
+* separate lists attached at the event level not within UserListManager
+* 
 
 ### MyEvents and Event Creation
 * android has its own time checker, no need to check it on your own 
@@ -17,7 +19,6 @@
 * when you delete a profile, it deletes the profile in the database but its information is still present on the screen 
 * for delete profile, add a dialogue pop up to confirm if user really wants to 
 
-
 ### Notifications
 * not really there since database wasn't running quite yet
 * link users and notifications 
@@ -25,7 +26,7 @@
   * user can have a collection of notifications 
   * separate notifications they have viewed from the ones they haven't OR-> flag in each notification (userViewed = false, some ui aspect to showcase this like a red dot set to visible or invisible depending on flag)
     * either of these would help with the fact once a user views a notification, they would disappear but admin would still need access to them 
-** this would help with notification history viewing also (is this needed?)
+  * this would help with notification history viewing also (is this needed?)
 * remove deviceID since others can see it 
 * for admin to look through notifications, they could find a user and look through their notifications 
 * conditionally set button on content for notification view, you could change the name of the button so its more explicit 
@@ -41,8 +42,8 @@
 * maybe take a pause on geolocation and admin, focus on other stuff as the stuff before needs to be complete or at least close to
 * break into teams to split work
 * get database stuff done today or at least really soon
-** getting qr and image set up for the db 
-
+  * getting qr and image set up for the db
+* comment more,  
 
 ## For presentation 
 * It's in-front of everyone...
