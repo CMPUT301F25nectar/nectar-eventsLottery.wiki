@@ -22,9 +22,9 @@
 * not really there since database wasn't running quite yet
 * link users and notifications 
 * you can have a collections within collections
-** user can have a collection of notifications
-** separate notifications they have viewed from the ones they haven't OR-> flag in each notification (userViewed = false, some ui aspect to showcase this like a red dot set to visible or invisible depending on flag)
-*** either of these would help with the fact once a user views a notification, they would disappear but admin would still need access to them 
+  * user can have a collection of notifications 
+  * separate notifications they have viewed from the ones they haven't OR-> flag in each notification (userViewed = false, some ui aspect to showcase this like a red dot set to visible or invisible depending on flag)
+    * either of these would help with the fact once a user views a notification, they would disappear but admin would still need access to them 
 ** this would help with notification history viewing also (is this needed?)
 * remove deviceID since others can see it 
 * for admin to look through notifications, they could find a user and look through their notifications 
