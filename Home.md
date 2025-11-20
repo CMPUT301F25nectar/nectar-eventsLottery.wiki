@@ -5,6 +5,8 @@ Welcome to the nectar-eventsLottery wiki!
 [Meeting #2](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Meeting-%232)  
 [Meeting #3](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Meeting-%233)
 [Meeting #4](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Meeting-%234)
+[Meeting #5](https://github.com/CMPUT301F25nectar/nectar-eventsLottery/wiki/Meeting-%235)
+[Meeting #6]
 
 ## Product Backlog
 [Product Backlog](https://github.com/orgs/CMPUT301F25nectar/projects/1)
