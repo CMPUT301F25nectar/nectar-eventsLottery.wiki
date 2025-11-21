@@ -58,8 +58,9 @@
 # Sprint Planning 
 ## Monika 
 * making database functions consisted with new event class 
+* adding methods for notifications
 ## Riya
-* updating how notifications are stored
+* planning how to access notifications
 ## Chanelle 
 * making it so the user cant see the values they entered in profile creation
 * working on viewing already created profile
