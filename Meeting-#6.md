@@ -13,7 +13,6 @@
 * auto-replacement
 * scrap delay 
 
-
 ### MyEvents and Event Creation
 * android has its own time checker, no need to check it on your own 
 * add the asterisks to indicate mandatory fields
@@ -55,3 +54,19 @@
 ## For presentation 
 * It's in-front of everyone...
 * Make a script, so everyone has an idea of what they are gonna say 
+
+# Sprint Planning 
+## Monika 
+* making database functions consisted with new event class 
+## Riya
+* updating how notifications are stored
+## Chanelle 
+* making it so the user cant see the values they entered in profile creation
+* working on viewing already created profile
+## Hana 
+* working more with qr codes -> eventID scanned to event details for that event 
+* adding a different range, waitlist period AND registration period 
+* more on entrant viewing, how to have download as csv 
+* admin planning 
+## Nour
+* working with the new added range of dates and registration/joining waitlist 
