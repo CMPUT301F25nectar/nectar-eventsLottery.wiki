@@ -66,8 +66,7 @@
 * working on viewing already created profile
 ## Hana 
 * working more with qr codes -> eventID scanned to event details for that event 
-* adding a different range, waitlist period AND registration period 
 * more on entrant viewing, how to have download as csv 
 * admin planning 
 ## Nour
-* working with the new added range of dates and registration/joining waitlist 
+* interaction with waitlist, interactions with all events
